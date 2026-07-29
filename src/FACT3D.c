@@ -70,7 +70,7 @@ uint32_t FACT3DCalculate(
 		{ 0.0f, 1.0f },
 		{ 1.0f, 1.0f }
 	};
-	static ALIGN(F3DAUDIO_DISTANCE_CURVE, sizeof(void*)) DefaultCurve =
+	static ALIGN(F3DAUDIO_DISTANCE_CURVE, 8) DefaultCurve =
 	{
 		(F3DAUDIO_DISTANCE_CURVE_POINT*) &DefaultCurvePoints[0], 2
 	};
