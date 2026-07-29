@@ -25,6 +25,7 @@
  */
 
 #include "FACT3D.h"
+#include "FAudio_internal.h"
 
 uint32_t FACT3DInitialize(
 	FACTAudioEngine *pEngine,
@@ -69,7 +70,7 @@ uint32_t FACT3DCalculate(
 		{ 0.0f, 1.0f },
 		{ 1.0f, 1.0f }
 	};
-	static F3DAUDIO_DISTANCE_CURVE DefaultCurve =
+	static ALIGN(F3DAUDIO_DISTANCE_CURVE, sizeof(void*)) DefaultCurve =
 	{
 		(F3DAUDIO_DISTANCE_CURVE_POINT*) &DefaultCurvePoints[0], 2
 	};

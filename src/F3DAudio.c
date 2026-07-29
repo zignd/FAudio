@@ -1451,7 +1451,7 @@ void F3DAudioCalculate(
 			{ x1, y1 }, \
 			{ x2, y2 } \
 		}; \
-		static F3DAUDIO_DISTANCE_CURVE name##Default = \
+		static ALIGN(F3DAUDIO_DISTANCE_CURVE, sizeof(void*)) name##Default = \
 		{ \
 			(F3DAUDIO_DISTANCE_CURVE_POINT*) &name##Points[0], 2 \
 		};
