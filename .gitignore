@@ -6,6 +6,8 @@
 obj/
 Debug/
 Release/
+/build/
+/build-sdl3/
 *.csproj.user
 *.vcxproj.user
 .DS_Store
